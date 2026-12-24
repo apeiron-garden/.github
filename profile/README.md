@@ -12,4 +12,4 @@ We also keep a record of how our questions change. A failed explanation can be t
 
 ---
 
-Our sister project [Chrysopoet](https://github.com/chrysopoet) asks how little machinery useful reasoning requires.
+**Our projects** · [cr8ops](https://github.com/cr8ops) · [Apeiron Garden](https://github.com/apeiron-garden) · [Chrysopoet](https://github.com/chrysopoet) · [Materith](https://github.com/materith) · [Ordinith](https://github.com/ordinith)

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">Apeiron Garden · The infinite sprout</title>
+  <defs>
+    <radialGradient id="grove">
+      <stop stop-color="#205f52"/><stop offset="1" stop-color="#06292c"/>
+    </radialGradient>
+    <linearGradient id="vine" x2="0" y2="1">
+      <stop stop-color="#ecffd4"/><stop offset="1" stop-color="#8dd8b2"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#grove)"/>
+  <g fill="none" stroke-linecap="round">
+    <circle cx="256" cy="256" r="204" stroke="#77b69c" stroke-width="5" opacity=".45"/>
+    <path d="M256 277C212 221 175 196 135 196A81 81 0 1 0 135 358C175 358 212 333 256 277S337 196 377 196A81 81 0 1 1 377 358C337 358 300 333 256 277Z" stroke="url(#vine)" stroke-width="28"/>
+    <path d="M256 382V212Q256 181 284 157M256 339Q253 385 206 401M256 358Q263 388 302 403" stroke="#bce3ba" stroke-width="15"/>
+    <path d="M254 218Q172 217 162 133Q239 137 254 218" fill="#a2dda7"/>
+    <path d="M262 191Q269 109 357 101Q353 181 262 191" fill="#d5efb9"/>
+    <path d="M256 35Q261 72 292 78Q262 81 256 119Q249 82 220 78Q250 73 256 35Z" fill="#ffe09b"/>
+    <circle cx="256" cy="277" r="22" fill="#ffe09b" stroke="#103f3b" stroke-width="7"/>
+  </g>
+</svg>

@@ -1,17 +1,15 @@
 ![Apeiron Garden — Cultivating the infinite.](https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/banner.svg)
 
-# Apeiron Garden
+## Tiny offline learners with explicit limits
 
-Offline, zero-dependency Rust research into small learners with explicit limits and reproducible benchmarks.
+Offline, zero-dependency Rust research exploring small, distinct learners and how they cooperate under strict memory and compute budgets.
 
-| Product | Role |
-| :--- | :--- |
-| **[Spore](https://github.com/apeiron-garden/spore)** | Sub-10 KB discrete micro-models with exact byte budgets and abstention |
-| **[Seedling](https://github.com/apeiron-garden/seedling)** | Bounded symbolic relational rule induction |
-| **[Rhizome](https://github.com/apeiron-garden/rhizome)** | Compact offline character and token GPTs |
-| **[Graft](https://github.com/apeiron-garden/graft)** | Cooperation and distillation layer connecting independent learners |
+- **Spore** — Sub-10 KB discrete micro-models with exact parameter-byte budgets and abstention.
+- **Seedling** — Bounded symbolic relational rule induction from labelled examples.
+- **Rhizome** — Compact offline character and token GPTs trained and run from scratch.
+- **Graft** — Cooperation, candidate guidance, and distillation connecting independent learners.
 
-Core crates use only the Rust standard library. Claims are tested against simple baselines; negative results stay in the record.
+Core crates depend only on the Rust standard library. Claims are tested against simple baselines, and negative results stay in the record.
 
 ---
 

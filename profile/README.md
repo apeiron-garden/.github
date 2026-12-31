@@ -1,33 +1,33 @@
 ![apeiron-garden — What does a seed remember?](https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/banner.png)
 
-## Tiny offline learners with explicit limits
+## Quiet studies in pattern, memory, and restraint
 
-Offline, zero-dependency Rust research exploring small, distinct learners and how they cooperate under strict memory and compute budgets.
+Independent research into what emerges when intelligence is kept small, self-contained, and accountable to its own silence.
 
-Core crates depend only on the Rust standard library. Claims are tested against simple baselines, and negative results stay in the record.
+Nothing here depends on scale for its own sake. What fails stays beside what holds; the garden remembers both.
 
 ---
 
 <details>
 <summary>Tool reference</summary>
 
-### Stage 1 · Individual learners
+### Stage 1 · Separate roots
 
-Choose a learner based on the examples you have and the predictions you need.
+Distinct lines of inquiry, each kept small enough to inspect from end to end.
 
-| Product | Crate | What it does |
-|---|---|---|
-| [<img src="https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/avatars/spore.png" width="56" height="56" alt=""><br>**spore**](https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/banners/spore.png) | `spore` | Train tiny models that can abstain when evidence is weak. |
-| [<img src="https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/avatars/seedling.png" width="56" height="56" alt=""><br>**seedling**](https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/banners/seedling.png) | `seedling` | Learn symbolic rules from labelled examples. |
-| [<img src="https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/avatars/rhizome.png" width="56" height="56" alt=""><br>**rhizome**](https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/banners/rhizome.png) | `rhizome` | Train character and token language models offline. |
+| Product | What it explores |
+|---|---|
+| <img src="https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/avatars/spore.png" width="56" height="56" alt=""><br>**spore** | Knowing when to speak, and when to withhold an answer. |
+| <img src="https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/avatars/seedling.png" width="56" height="56" alt=""><br>**seedling** | Finding durable shape in sparse observations. |
+| <img src="https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/avatars/rhizome.png" width="56" height="56" alt=""><br>**rhizome** | Following threads of sequence from the ground up. |
 
-### Stage 2 · Combined learners
+### Stage 2 · Shared ground
 
-Use the learners together while keeping their models independent.
+Bringing separate threads into conversation without merging them into one.
 
-| Product | Crate | What it does |
-|---|---|---|
-| [<img src="https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/avatars/graft.png" width="56" height="56" alt=""><br>**graft**](https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/banners/graft.png) | `graft` | Let independent learners guide one another. |
+| Product | What it explores |
+|---|---|
+| <img src="https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/avatars/graft.png" width="56" height="56" alt=""><br>**graft** | Letting independent perspectives inform each other while staying distinct. |
 
 </details>
 

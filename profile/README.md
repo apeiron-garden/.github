@@ -1,4 +1,4 @@
-![Apeiron Garden — Cultivating the infinite.](https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/banner.svg)
+![apeiron-garden — Grow small models from simple rules.](https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/banner.png)
 
 ## Tiny offline learners with explicit limits
 

@@ -4,10 +4,16 @@
 
 Offline, zero-dependency Rust research exploring small, distinct learners and how they cooperate under strict memory and compute budgets.
 
-- **Spore** — Sub-10 KB discrete micro-models with exact parameter-byte budgets and abstention.
-- **Seedling** — Bounded symbolic relational rule induction from labelled examples.
-- **Rhizome** — Compact offline character and token GPTs trained and run from scratch.
-- **Graft** — Cooperation, candidate guidance, and distillation connecting independent learners.
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/banners/spore.png"><img src="https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/avatars/spore.png" width="56" height="56" alt=""><br><strong>spore</strong></a><br>Train tiny models that can abstain when evidence is weak.</td>
+<td width="50%" valign="top"><a href="https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/banners/seedling.png"><img src="https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/avatars/seedling.png" width="56" height="56" alt=""><br><strong>seedling</strong></a><br>Learn symbolic rules from labelled examples.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/banners/rhizome.png"><img src="https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/avatars/rhizome.png" width="56" height="56" alt=""><br><strong>rhizome</strong></a><br>Train character and token language models offline.</td>
+<td width="50%" valign="top"><a href="https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/banners/graft.png"><img src="https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/avatars/graft.png" width="56" height="56" alt=""><br><strong>graft</strong></a><br>Let independent learners guide one another.</td>
+</tr>
+</table>
 
 Core crates depend only on the Rust standard library. Claims are tested against simple baselines, and negative results stay in the record.
 

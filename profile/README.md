@@ -1,4 +1,4 @@
-![apeiron-garden — What does a seed remember?](https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/banner.png)
+![apeiron-garden — Grow small models from simple rules.](https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/banner.png)
 
 ## Quiet studies in pattern, memory, and restraint
 
@@ -28,6 +28,7 @@ Bringing separate threads into conversation without merging them into one.
 | Product | What it explores |
 |---|---|
 | <img src="https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/avatars/graft.png" width="56" height="56" alt=""><br>**graft** | Letting independent perspectives inform each other while staying distinct. |
+| <img src="https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/avatars/scion-code.png" width="56" height="56" alt=""><br>**scion-code** | How four garden engines can help a local coding agent decide what to examine next. |
 
 </details>
 

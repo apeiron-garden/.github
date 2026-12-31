@@ -9,18 +9,25 @@ Core crates depend only on the Rust standard library. Claims are tested against 
 ---
 
 <details>
-<summary>Products</summary>
+<summary>Tool reference</summary>
 
-<table>
-<tr>
-<td width="50%" valign="top"><a href="https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/banners/spore.png"><img src="https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/avatars/spore.png" width="56" height="56" alt=""><br><strong>spore</strong></a><br>Train tiny models that can abstain when evidence is weak.</td>
-<td width="50%" valign="top"><a href="https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/banners/seedling.png"><img src="https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/avatars/seedling.png" width="56" height="56" alt=""><br><strong>seedling</strong></a><br>Learn symbolic rules from labelled examples.</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/banners/rhizome.png"><img src="https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/avatars/rhizome.png" width="56" height="56" alt=""><br><strong>rhizome</strong></a><br>Train character and token language models offline.</td>
-<td width="50%" valign="top"><a href="https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/banners/graft.png"><img src="https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/avatars/graft.png" width="56" height="56" alt=""><br><strong>graft</strong></a><br>Let independent learners guide one another.</td>
-</tr>
-</table>
+### Stage 1 · Individual learners
+
+Choose a learner based on the examples you have and the predictions you need.
+
+| Product | Crate | What it does |
+|---|---|---|
+| [<img src="https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/avatars/spore.png" width="56" height="56" alt=""><br>**spore**](https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/banners/spore.png) | `spore` | Train tiny models that can abstain when evidence is weak. |
+| [<img src="https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/avatars/seedling.png" width="56" height="56" alt=""><br>**seedling**](https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/banners/seedling.png) | `seedling` | Learn symbolic rules from labelled examples. |
+| [<img src="https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/avatars/rhizome.png" width="56" height="56" alt=""><br>**rhizome**](https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/banners/rhizome.png) | `rhizome` | Train character and token language models offline. |
+
+### Stage 2 · Combined learners
+
+Use the learners together while keeping their models independent.
+
+| Product | Crate | What it does |
+|---|---|---|
+| [<img src="https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/avatars/graft.png" width="56" height="56" alt=""><br>**graft**](https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/banners/graft.png) | `graft` | Let independent learners guide one another. |
 
 </details>
 

@@ -1,4 +1,4 @@
-![apeiron-garden — Grow small models from simple rules.](https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/banner.png)
+![apeiron-garden — What does a seed remember?](https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/banner.png)
 
 ## Quiet studies in pattern, memory, and restraint
 

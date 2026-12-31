@@ -1,4 +1,4 @@
-![Apeiron Garden — A black seed unfurls a golden root inside a floating crescent of moss.](https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/banner.png)
+![apeiron-garden — What does a seed remember?](https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/banner.png)
 
 ## Tiny offline learners with explicit limits
 

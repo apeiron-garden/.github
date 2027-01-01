@@ -17,9 +17,9 @@ Distinct lines of inquiry, each kept small enough to inspect from end to end.
 
 | Product | What it explores |
 |---|---|
-| <img src="https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/avatars/spore.png" width="56" height="56" alt=""><br>**spore** | Knowing when to speak, and when to withhold an answer. |
-| <img src="https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/avatars/seedling.png" width="56" height="56" alt=""><br>**seedling** | Finding durable shape in sparse observations. |
-| <img src="https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/avatars/rhizome.png" width="56" height="56" alt=""><br>**rhizome** | Following threads of sequence from the ground up. |
+| [<img src="https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/avatars/spore.png" width="56" height="56" alt=""><br>**spore**](https://github.com/apeiron-garden/spore) | Knowing when to speak, and when to withhold an answer. |
+| [<img src="https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/avatars/seedling.png" width="56" height="56" alt=""><br>**seedling**](https://github.com/apeiron-garden/seedling) | Finding durable shape in sparse observations. |
+| [<img src="https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/avatars/rhizome.png" width="56" height="56" alt=""><br>**rhizome**](https://github.com/apeiron-garden/rhizome) | Following threads of sequence from the ground up. |
 
 ### Stage 2 · Shared ground
 
@@ -27,8 +27,8 @@ Bringing separate threads into conversation without merging them into one.
 
 | Product | What it explores |
 |---|---|
-| <img src="https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/avatars/graft.png" width="56" height="56" alt=""><br>**graft** | Letting independent perspectives inform each other while staying distinct. |
-| <img src="https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/avatars/scion-code.png" width="56" height="56" alt=""><br>**scion-code** | How four garden engines can help a local coding agent decide what to examine next. |
+| [<img src="https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/avatars/graft.png" width="56" height="56" alt=""><br>**graft**](https://github.com/apeiron-garden/graft) | Letting independent perspectives inform each other while staying distinct. |
+| [<img src="https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/avatars/scion-code.png" width="56" height="56" alt=""><br>**scion-code**](https://github.com/apeiron-garden/scion-code) | How four garden engines can help a local coding agent decide what to examine next. |
 
 </details>
 

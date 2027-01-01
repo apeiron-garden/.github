@@ -1,4 +1,4 @@
-![apeiron-garden — Four small engines. A garden of reflexes.](https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/banner.png)
+![apeiron-garden — What wakes beneath the stone?](https://raw.githubusercontent.com/apeiron-garden/.github/main/profile/banner.png)
 
 ## Quiet studies in pattern, memory, and restraint
 
